@@ -1,0 +1,130 @@
+.body{
+        background: linear-gradient(135deg,#bd38cf 0%,#f30e9b 100%);
+        width: 1250px;
+        height: 550px;
+        display: flex;
+        justify-content: center;  
+        align-items: center;
+    }
+
+.mainbox{
+    width: 370px;
+    height: 400px;
+    background-color: white;
+    border-radius: 5px;
+   text-align: center;
+ 
+}
+
+button{
+    width: 150px;
+    height: 40px;
+    font-size: medium;
+    border-radius: 5px;
+    border: 1px  solid white;
+    
+}
+
+.login{ 
+    background: linear-gradient(135deg,#bd38cf 0%,#f30e9b 100%);
+    color: white;
+    font-weight: bold;
+}
+
+.signup{
+    background-color: white;
+    border: 1px rgb(173, 172, 172) solid;
+    font-weight: bold;
+}
+
+.email{
+    width: 290px;
+    height: 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+    border: 1px rgb(173, 172, 172) solid;
+    font-size: large;
+
+}
+
+.password{
+    width: 290px;
+    height: 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+    border: 1px rgb(173, 172, 172) solid;
+    font-size: large;
+}
+
+.for_pass{
+    color: #ff51bc;
+    text-align: left;
+    margin-left: 50px;
+    font-weight: 500;
+}
+
+.login_button{
+    background: linear-gradient(135deg,#bd38cf 0%,#f30e9b 50%);
+    color: white;
+    width: 290px;
+    height: 40px;
+    margin-top: 20px;
+    font-weight:bold ;
+}
+
+.last_para{
+    margin-top: 20px;
+}
+
+a{
+    color: #ff51bc;
+}
+
+
+                                   /* SIGN UP SECTION */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
